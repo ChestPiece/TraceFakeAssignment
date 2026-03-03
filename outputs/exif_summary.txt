@@ -1,0 +1,7 @@
+EXIF Summary
+============
+Total real images: 50
+Total fake images: 50
+Real images missing EXIF: 50
+Fake images missing EXIF: 50
+
